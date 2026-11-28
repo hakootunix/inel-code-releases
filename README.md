@@ -12,19 +12,15 @@ Sem Electron. Sem telemetria invasiva. Projetado para abrir instantaneamente, co
 ## 🖥️ Visão Geral da Interface
 
 ### 1. Tela Inicial Zero-Config & Descoberta Silenciosa de IA
-*(Cole aqui a **4ª 
-imagem** — Tela Inicial com os 21 templates e selo Ollama detectado)*
-
-### 2. Busca Semântica Universal no Hover + Preview Ao Vivo
+*(Cole aqui a **4ª imagem** — Tela Inicial com os 21 templates e selo Ollama detectado)*
+<img width="5120" height="3200" alt="Captura de Tela 2026-11-28 às 10 45 32" src="https://github.com/user-attachments/assets/1a22bac4-3331-403e-8bb9-212f4fa6bcea" />### 2. Busca Semântica Universal no Hover + Preview Ao Vivo
 *(Cole aqui a **1ª imagem** — Hover semântico sobre `PHP_VERSION` com Timeline Git + Preview rodando)*
-
-### 3. Agente de IA Integrado & Edição Multi-Linguagem
+<img width="5120" height="3200" alt="Captura de Tela 2026-11-28 às 10 50 19" src="https://github.com/user-attachments/assets/b582e715-fc59-4f9c-827f-5d3e14332b58" />### 3. Agente de IA Integrado & Edição Multi-Linguagem
 *(Cole aqui a **2ª imagem** — Editor de 3 colunas com código ADVPL e Chat do Agente gerando funções)*
-
+<img width="5120" height="3200" alt="Captura de Tela 2026-11-28 às 10 47 54" src="https://github.com/user-attachments/assets/59dfc413-d44e-424b-8647-1bb646bbae7b" />
 ### 4. Designer Visual Drag & Drop TOTVS Protheus + SmartClient
 *(Cole aqui a **3ª imagem** — Designer Visual com 16 componentes gerando `FWDialogModal` em tempo real)*
-
----
+<img width="5120" height="3200" alt="Captura de Tela 2026-11-28 às 10 46 13" src="https://github.com/user-attachments/assets/5b2048e5-045c-428c-81ee-5a06187c71fb" />---
 
 ## 📊 Benchmarks Reais (Apple M4 • macOS)
 
@@ -72,10 +68,10 @@ Esta é uma versão pública de avaliação para a comunidade. Encontrou algum b
 
 ---
 *Aviso Legal: TOTVS®, Protheus®, ADVPL®, TLPP® e SmartClient® são marcas registradas da TOTVS S.A. O InelCode é um projeto independente e não possui vínculo ou endosso da TOTVS S.A.*
-<img width="5120" height="3200" alt="Captura de Tela 2026-11-28 às 10 50 19" src="https://github.com/user-attachments/assets/b582e715-fc59-4f9c-827f-5d3e14332b58" />
-<img width="5120" height="3200" alt="Captura de Tela 2026-11-28 às 10 47 54" src="https://github.com/user-attachments/assets/59dfc413-d44e-424b-8647-1bb646bbae7b" />
-<img width="5120" height="3200" alt="Captura de Tela 2026-11-28 às 10 46 13" src="https://github.com/user-attachments/assets/5b2048e5-045c-428c-81ee-5a06187c71fb" />
-<img width="5120" height="3200" alt="Captura de Tela 2026-11-28 às 10 45 32" src="https://github.com/user-attachments/assets/1a22bac4-3331-403e-8bb9-212f4fa6bcea" />
+
+
+
+
 
 
 
