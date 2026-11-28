@@ -14,16 +14,16 @@ Sem Electron. Sem telemetria invasiva. Projetado para abrir instantaneamente, co
 
 
 ### 1. Tela Inicial Zero-Config & Descoberta Silenciosa de IA
-<img width="5120" height="3200" alt="Captura de Tela 2026-11-28 às 10 45 32" src="https://github.com/user-attachments/assets/1a22bac4-3331-403e-8bb9-212f4fa6bcea" />.
+![Tela Inicial](./home.png)
 
 ### 2. Busca Semântica Universal no Hover + Preview Ao Vivo
-<img width="5120" height="3200" alt="Captura de Tela 2026-11-28 às 10 50 19" src="https://github.com/user-attachments/assets/b582e715-fc59-4f9c-827f-5d3e14332b58" />.
+![Busca Semântica e Preview](./interface.png)
 
 ### 3. Agente de IA Integrado & Edição Multi-Linguagem
-<img width="5120" height="3200" alt="Captura de Tela 2026-11-28 às 10 47 54" src="https://github.com/user-attachments/assets/59dfc413-d44e-424b-8647-1bb646bbae7b" />.
+![Agente de IA e Multi-Linguagem](./linguagem.png)
 
 ### 4. Designer Visual Drag & Drop TOTVS Protheus + SmartClient
-<img width="5120" height="3200" alt="Captura de Tela 2026-11-28 às 10 46 13" src="https://github.com/user-attachments/assets/5b2048e5-045c-428c-81ee-5a06187c71fb" />.
+![Designer Visual Protheus](./visual.png)
 
 
 
