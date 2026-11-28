@@ -27,10 +27,10 @@ brew install --cask hakootunix/inelcode/inelcode
 
 ## 🖥️ Interface Overview / Visão Geral da Interface
 
-* **Welcome Screen:** `![Welcome Screen](./interface.png)`
-* **Semantic Hover:** `![Semantic Hover & Live Preview](./busca.png)`
-* **AI Agent:** `![AI Agent & Multi-Language](./linguagem.png)`
-* **Protheus Designer:** `![Protheus Visual Designer](./visual.png)`
+* **Welcome Screen:** ![Welcome Screen](./interface.png)
+* **Semantic Hover:** ![Semantic Hover & Live Preview](./busca.png)
+* **AI Agent:** ![AI Agent & Multi-Language](./linguagem.png)
+* **Protheus Designer:** ![Protheus Visual Designer](./visual.png)
 
 ---
 
