@@ -1,17 +1,35 @@
-
 # ⚡ InelCode IDE (macOS Apple Silicon)
 
-**IDE nativo de ultra-baixa latência construído em C++23, Swift/AppKit e Lua 5.4 — com IA Local (Ollama) e Híbrida (BYOK).**
-
-Sem Electron. Sem telemetria invasiva. Projetado para abrir instantaneamente, consumir o mínimo de memória e orquestrar agentes de IA locais ou na nuvem com segurança Zero-Trust.
-
-### 📥 [Baixar InelCode v1.0.0-beta (.dmg — 5.1 MB)](https://github.com)
+[🇺🇸 **English**](#-english) • [🇧🇷 **Português**](#-português)
 
 ---
 
-## 🖥️ Visão Geral da Interface
+## 🇺🇸 English
 
+**Ultra-low latency native IDE built in C++23, Swift/AppKit, and Lua 5.4 — featuring Local (Ollama) and Hybrid (BYOK) AI.**
 
+* Zero Electron, zero invasive telemetry, instant launch times, and low memory overhead.
+* **Quick Install via Homebrew:** `brew install --cask hakootunix/inelcode/inelcode`
+* **Direct Download:** [InelCode v1.0.0-beta (.dmg — 5.1 MB)](https://github.com)
+* **Highlights:** Hybrid AI (Ollama + BYOK for Claude, OpenAI, Gemini, etc.), Universal Semantic Hover (21+ languages), Multi-File Composer with Inline Diff, Zero-Trust security, and native suites for Python/PHP, TOTVS Protheus (ADVPL/TLPP), and Lua 5.4.
+* **Benchmarks (Apple M4):** Cold Start in **99.1 ms** (vs. ~1.5–3s for Electron), RAM usage around **196.9 MB**, and installer size of **~5.1 MB**.
+* For manual installation or SHA-256 verification, please refer to the full template in the source document.
+
+---
+
+## 🇧🇷 Português
+
+**IDE nativo de ultra-baixa latência construído em C++23, Swift/AppKit e Lua 5.4 — com IA Local (Ollama) e Híbrida (BYOK).**
+
+* Sem Electron, sem telemetria invasiva, abertura instantânea e baixo consumo de memória.
+* **Instalação Rápida via Homebrew:** `brew install --cask hakootunix/inelcode/inelcode`
+* **Download Direto:** [InelCode v1.0.0-beta (.dmg — 5.1 MB)](https://github.com)
+* **Principais Diferenciais:** IA Híbrida (Ollama + BYOK para Claude, OpenAI, Gemini, etc.), Busca Semântica no Hover (21+ linguagens), Composer Multi-Arquivo com Inline Diff, segurança Zero-Trust e suítes nativas para Python/PHP, TOTVS Protheus (ADVPL/TLPP) e Lua 5.4.
+* **Benchmarks (Apple M4):** Cold Start em **99.1 ms** (contra ~1,5–3s em Electron), RAM em **196.9 MB** e instalador de **~5.1 MB**.
+* Para instruções de instalação manual e verificação SHA-256, consulte o documento original completo.
+
+---
+*Legal Notice / Aviso Legal: TOTVS®, Protheus®, ADVPL®, TLPP® e SmartClient® are registered trademarks of TOTVS S.A. InelCode is an independent project and is not affiliated with or endorsed by TOTVS S.A.*
 
 ### 1. Tela Inicial Zero-Config & Descoberta Silenciosa de IA
 ![Tela Inicial](./interface.png)
