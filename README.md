@@ -15,6 +15,7 @@
 * **Benchmarks (Apple M4):** Cold Start in **99.1 ms** (vs. ~1.5–3s for Electron), RAM usage around **196.9 MB**, and installer size of **~5.1 MB**.
 * For manual installation or SHA-256 verification, please refer to the full template in the source document.
 
+*Legal Notice / Aviso Legal: TOTVS®, Protheus®, ADVPL®, TLPP® e SmartClient® are registered trademarks of TOTVS S.A. InelCode is an independent project and is not affiliated with or endorsed by TOTVS S.A.*
 ---
 
 ## 🇧🇷 Português
@@ -28,8 +29,9 @@
 * **Benchmarks (Apple M4):** Cold Start em **99.1 ms** (contra ~1,5–3s em Electron), RAM em **196.9 MB** e instalador de **~5.1 MB**.
 * Para instruções de instalação manual e verificação SHA-256, consulte o documento original completo.
 
+*Aviso Legal: TOTVS®, Protheus®, ADVPL®, TLPP® e SmartClient® são marcas registradas da TOTVS S.A. O InelCode é um projeto independente e não possui vínculo ou endosso da TOTVS S.A.*
 ---
-*Legal Notice / Aviso Legal: TOTVS®, Protheus®, ADVPL®, TLPP® e SmartClient® are registered trademarks of TOTVS S.A. InelCode is an independent project and is not affiliated with or endorsed by TOTVS S.A.*
+
 
 ### 1. Tela Inicial Zero-Config & Descoberta Silenciosa de IA
 ![Tela Inicial](./interface.png)
