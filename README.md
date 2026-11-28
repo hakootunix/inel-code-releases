@@ -1,3 +1,4 @@
+
 # ⚡ InelCode IDE (macOS Apple Silicon)
 
 **IDE nativo de ultra-baixa latência construído em C++23, Swift/AppKit e Lua 5.4 — com IA Local (Ollama) e Híbrida (BYOK).**
