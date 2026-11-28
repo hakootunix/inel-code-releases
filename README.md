@@ -70,9 +70,10 @@ Esta é uma versão pública de avaliação para a comunidade. Encontrou algum b
 
 ---
 *Aviso Legal: TOTVS®, Protheus®, ADVPL®, TLPP® e SmartClient® são marcas registradas da TOTVS S.A. O InelCode é um projeto independente e não possui vínculo ou endosso da TOTVS S.A.*
-<img width="2560" height="1600" alt="Captura de Tela 2026-11-28 às 10 46 13" src="https://github.com/user-attachments/assets/65e6ce46-f81c-4a8b-b1db-14f57441dabc" />
-<img width="2560" height="1600" alt="Captura de Tela 2026-11-28 às 10 47 54" src="https://github.com/user-attachments/assets/0d69832f-3417-4c1e-878c-5be93c5f8920" />
-<img width="2560" height="1600" alt="Captura de Tela 2026-11-28 às 10 50 19" src="https://github.com/user-attachments/assets/e373f00f-d8b4-43e4-ae40-d115b86450a3" />
-<img width="2560" height="1600" alt="Captura de Tela 2026-11-28 às 10 50 19" src="https://github.com/user-attachments/assets/423d3ae1-9a04-49a4-a23c-790b5d6341ba" />
+<img width="2560" height="1600" alt="Captura de Tela 2026-11-28 às 10 47 54" src="https://github.com/user-attachments/assets/e972377a-a45a-47f3-8827-2a9019dce4f9" />
+<img width="2560" height="1600" alt="Captura de Tela 2026-11-28 às 10 46 13" src="https://github.com/user-attachments/assets/9c89f227-6964-4e00-8f53-00d6c351905d" />
+<img width="2560" height="1600" alt="Captura de Tela 2026-11-28 às 10 50 19" src="https://github.com/user-attachments/assets/8f860892-fa7f-4dbf-909d-8311a16e6bc8" />
+
+
 
 
