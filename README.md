@@ -27,8 +27,6 @@ Sem Electron. Sem telemetria invasiva. Projetado para abrir instantaneamente, co
 
 
 
-
-
 ## 📊 Benchmarks Reais (Apple M4 • macOS)
 
 | Métrica | InelCode (Nativo C++23 / Swift) | IDEs Baseados em Electron |
