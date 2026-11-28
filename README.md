@@ -53,6 +53,12 @@ Sem Electron. Sem telemetria invasiva. Projetado para abrir instantaneamente, co
 
 ## 📦 Como Instalar (Beta)
 
+### 🍺 Instalação Rápida via Homebrew (Recomendado)
+```bash
+brew install --cask hakootunix/inelcode/inelcode
+```
+
+
 1. Baixe o **`InelCode-1.0.0-arm64.dmg`** na aba [Releases](https://github.com).
 2. Abra o `.dmg` e arraste o **InelCode** para a pasta **Applications**.
 3. Como esta build de teste utiliza assinatura *ad-hoc*, execute o comando abaixo no **Terminal** antes de abrir pela primeira vez:
