@@ -14,10 +14,10 @@ Sem Electron. Sem telemetria invasiva. Projetado para abrir instantaneamente, co
 
 
 ### 1. Tela Inicial Zero-Config & Descoberta Silenciosa de IA
-![Tela Inicial](./home.png)
+![Tela Inicial](./interface.png)
 
 ### 2. Busca Semântica Universal no Hover + Preview Ao Vivo
-![Busca Semântica e Preview](./interface.png)
+![Busca Semântica e Preview](./busca.png)
 
 ### 3. Agente de IA Integrado & Edição Multi-Linguagem
 ![Agente de IA e Multi-Linguagem](./linguagem.png)
