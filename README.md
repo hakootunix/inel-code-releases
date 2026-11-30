@@ -39,13 +39,14 @@ brew install --cask hakootunix/inelcode/inelcode
 
 ---
 
-## 📊 Real Benchmarks (Apple M4 • macOS)
+## 📊 Real Benchmarks (Apple M4 • macOS)/   INELCODE IDE — BENCHMARK OFICIAL DE PERFORMANCE
+  Data: 30/11/2026 10:00:56
 
 | Metric | InelCode (Native C++23 / Swift) | Electron-based IDEs |
 | :--- | :---: | :---: |
-| **Cold Start** | **99.1 ms** | ~1,500 – 3,000 ms |
-| **RAM Usage (RSS)** | **196.9 MB** | ~900 – 1,400 MB |
-| **Installer Size** | **~5.4 MB** | > 300 MB |
+| **Cold Start** | **95.4 ms** | ~1,500 – 3,000 ms |
+| **RAM Usage (RSS)** | **172.5 MB** | ~900 – 1,400 MB |
+| **Installer Size** | **~5.3 MB** | > 300 MB |
 | **Search & RAG Engine** | **C++23 + USearch Vector** | Node.js / IPC |
 
 ---
