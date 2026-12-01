@@ -14,8 +14,8 @@ No Electron. No invasive telemetry. Engineered for instant startup, minimal RAM 
 ```bash
 brew install --cask hakootunix/inelcode/inelcode
 ```
-* **Direct Download:** [InelCode v1.0.0-beta (.dmg — 5,3 MB)](https://github.com/hakootunix/inel-code-releases/releases/download/v1.0.0-beta/InelCode-1.0.0-arm64.dmg)
-* **SHA-256:** `bf94809ffce69fd3f42ab24461c7d2644ed0db8f52c231c3587a7160cabcc879`
+* **Direct Download:** [InelCode v1.0.0-beta (.dmg — 5,2 MB)](https://github.com/hakootunix/inel-code-releases/releases/download/v1.0.0-beta/InelCode-1.0.0-arm64.dmg)
+* **SHA-256:** `94b2625010855e81accebe7fd9fdbb0520299ad7fa508ce1f761105fa204bb13`
 
 ---
 
@@ -85,7 +85,7 @@ Sem Electron. Sem telemetria invasiva. Projetado para abrir instantaneamente, co
 ```bash
 brew install --cask hakootunix/inelcode/inelcode
 ```
-* **Download Direto:** [InelCode v1.0.0-beta (.dmg — 5,3 MB)](https://github.com/hakootunix/inel-code-releases/releases/download/v1.0.0-beta/InelCode-1.0.0-arm64.dmg)
+* **Download Direto:** [InelCode v1.0.0-beta (.dmg — 5,2 MB)](https://github.com/hakootunix/inel-code-releases/releases/download/v1.0.0-beta/InelCode-1.0.0-arm64.dmg)
 
 ### ✨ Principais Diferenciais
 
