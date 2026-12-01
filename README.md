@@ -15,7 +15,7 @@ No Electron. No invasive telemetry. Engineered for instant startup, minimal RAM 
 brew install --cask hakootunix/inelcode/inelcode
 ```
 * **Direct Download:** [InelCode v1.0.0-beta (.dmg — 5,3 MB)](https://github.com/hakootunix/inel-code-releases/releases/download/v1.0.0-beta/InelCode-1.0.0-arm64.dmg)
-* **SHA-256:** `8dd44caedf7b38851f448ce756d563b3c978bc986676368b1b2a8d0749644f3e`
+* **SHA-256:** `018056757c0d248a136ed51179548fbdf61429486503bee413e6e00fca1f709b`
 
 ---
 
